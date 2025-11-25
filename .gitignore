@@ -1,5 +1,13 @@
+# Pastas de build
 bin/
 obj/
+
+# Pacotes NuGet
 /packages/
-riderModule.iml
+
+# Configuração do Rider
+.idea/
+*.iml
+
+# ReSharper
 /_ReSharper.Caches/
