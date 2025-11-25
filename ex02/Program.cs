@@ -5,14 +5,15 @@ class Program
     static void Main(string[] args)
     {
         int N;
+        int[] vet;
         
         N = Convert.ToInt32(Console.ReadLine());
-        int[] vet = new int[N];
+         vet = new int[N];
 
         string[] s = Console.ReadLine().Split(' ');
         for (int i = 0; i < N; i++)
         {
-            vet[i] = Convert.ToInt32(s[i]);
+            vet[i] = int.Parse(s[i]);
         }
 
         for (int i = 0; i < N; i++)
